@@ -12,11 +12,24 @@ const arrayTwo = arrayOne.join(" ");
 console.log(arrayTwo)
 
 const numberList = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
-// 
+
+// For Each Method 
 console.log(numberList.length)
 numberList.forEach((e)=> {
     console.log(e)
 })
+
+
+// Map Method
+const tripled = numberList.map(num => num * 3)
+console.log(tripled.join(", "))
+
+const prices = [100, 200, 300];
+const withGST = prices.map(p => {
+    return { price: p, gstPrice: p * 1.18 };
+});
+console.log(withGST);
+
 
 // ## Revision
 
