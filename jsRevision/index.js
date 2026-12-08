@@ -30,6 +30,31 @@ const withGST = prices.map(p => {
 });
 console.log(withGST);
 
+withGST.forEach((e) => {
+    console.log(`The price is ${e.price} and with GST(18%) the price is ${e.gstPrice}.`)
+});
+
+
+// Filter Method
+const evenNumbers = numberList.filter(n => {
+    return n % 2 == 0;
+})
+evenNumbers.forEach(e => console.log(e))
+
+const found = evenNumbers.find(n => n > 2);
+console.log(found)
+
+const include = evenNumbers.includes(4);
+console.log(include)
+
+const fruits = ['apple', 'banana', 'apple', 'orange', 'banana', 'apple'];
+
+const count = fruits.reduce((acc, fruit) => {
+    console.log(`List: ${fruit}`)
+    acc[fruit] = (acc[fruit] || 0) + 1;
+    return acc;
+}, {});
+
 
 // ## Revision
 
