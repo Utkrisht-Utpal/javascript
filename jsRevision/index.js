@@ -114,39 +114,50 @@
 // console.log(y)
 
 
-// # Class and Object 
+// // # Class and Object 
 
-class Student {
-    constructor(name = "Utpal", grade =12){
-        this.Sname = name;
-        this.grade = grade;
-    }
+// class Student {
+//     constructor(name = "Utpal", grade =12){
+//         this.Sname = name;
+//         this.grade = grade;
+//     }
 
-    attendance() {
-        console.log(`${this.Sname} is present in ${this.grade}.`)
-    }
-}
+//     attendance() {
+//         console.log(`${this.Sname} is present in ${this.grade}.`)
+//     }
+// }
 
-class studentDetails extends Student {
-    constructor(phone, age = 19){
-        super();
-        this.phone = phone;
-        this.age = age;
-    }
+// class studentDetails extends Student {
+//     constructor(phone, age = 19){
+//         super();
+//         this.phone = phone;
+//         this.age = age;
+//     }
 
-    forDetails() {
-        console.log(`The student is ${this.age} years old and student's Phone number is ${this.phone} of ${this.Sname}.`)
-    }
+//     forDetails() {
+//         console.log(`The student is ${this.age} years old and student's Phone number is ${this.phone} of ${this.Sname}.`)
+//     }
 
-    attendance() {
-        super.attendance();
-        console.log("This is another function")
-    }
-}
+//     attendance() {
+//         super.attendance();
+//         console.log("This is another function")
+//     }
+// }
 
-const student1 = new Student(undefined, "University")
-student1.attendance()
+// const student1 = new Student(undefined, "University")
+// student1.attendance()
 
-const student2 = new studentDetails(8709819911, undefined)
-student2.forDetails()
-student2.attendance()
+// const student2 = new studentDetails(8709819911, undefined)
+// student2.forDetails()
+// student2.attendance()
+
+
+// // # Asynchronous JavaScript
+
+
+setTimeout(() => {
+    console.log("Hello world");
+    setTimeout(() => {
+        console.log("After 1 second");
+    }, 1000)
+}, 2000)
