@@ -67,20 +67,20 @@
 
 
 // // JSON
-let user = {
-    name: "Utpal",
-    age: 21
-};
+// let user = {
+//     name: "Utpal",
+//     age: 21
+// };
 
-// Convert object into JSON
-let data = JSON.stringify(user);
+// // Convert object into JSON
+// let data = JSON.stringify(user);
 
-console.log(data)
+// console.log(data)
 
-// Backend receives JSON and parses it
-let receivedData = JSON.parse(data);
+// // Backend receives JSON and parses it
+// let receivedData = JSON.parse(data);
 
-console.log(receivedData);
+// console.log(receivedData);
 
 
 
@@ -111,3 +111,7 @@ console.log(receivedData);
 // }
 
 // console.log(y)
+
+
+// # Class and Object 
+
