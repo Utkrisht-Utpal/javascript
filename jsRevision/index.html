@@ -1,19 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JS Revision</title>
     <script src="index.js" defer></script>
     <style>
-        body{
+        body {
             background-color: #0d1117;
             color: white;
             padding: 0 12px;
         }
     </style>
 </head>
+
 <body>
-    <h1 class="bodyText">Classroom</h1>
+    <h2>Forms and Indexes</h2>
+
+    <form action="POST">
+        <label>Name:
+            <input id="name" name="name">
+        </label>
+        <label>Email:
+            <input id="email" name="email">
+        </label>
+        <label>Password:
+            <input id="password" name="password">
+        </label>
+        <label>Captcha:
+            <input id="captcha" name="captcha">
+        </label>
+        <button type="submit" title="submit the form" class="submitbtn">Submit</button>
+        <button type="reset" title="reset the form" class="resetbtn">Reset</button>
+    </form>
 </body>
+
 </html>
