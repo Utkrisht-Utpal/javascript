@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JS Revision</title>
-    <!-- <script src="index.js" defer></script> -->
+    <script src="index.js" defer></script>
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -33,39 +33,39 @@
     </form>
 </body>
 <script>
-    const captchaInput = document.querySelector("#captcha");
-    const captchaText = document.querySelector(".captchaHolder");
-    let captchaAnswer;
+    // const captchaInput = document.querySelector("#captcha");
+    // const captchaText = document.querySelector(".captchaHolder");
+    // let captchaAnswer;
 
-    function addCaptcha() {
+    // function addCaptcha() {
 
-        const num1 = Math.floor((Math.random() * 10))
-        const num2 = Math.floor((Math.random() * 10))
-        let answer = num1 * num2;
+    //     const num1 = Math.floor((Math.random() * 10))
+    //     const num2 = Math.floor((Math.random() * 10))
+    //     let answer = num1 * num2;
 
-        captchaAnswer = answer;
+    //     captchaAnswer = answer;
 
-        return {
-            question: `${num1} * ${num2}`
-        };
-    };
-    const currentCaptcha = addCaptcha();
+    //     return {
+    //         question: `${num1} * ${num2}`
+    //     };
+    // };
+    // const currentCaptcha = addCaptcha();
 
-    captchaText.textContent = currentCaptcha.question;
+    // captchaText.textContent = currentCaptcha.question;
 
 
-    // Captcha validation
-    function captchaValidation(userAnswer) {
-        if (userAnswer == captchaAnswer) console.log("access granted")
-        else {
-            alert("The entered captcha is wrong, try again!!")
-        }
-    }
+    // // Captcha validation
+    // function captchaValidation(userAnswer) {
+    //     if (userAnswer == captchaAnswer) console.log("access granted")
+    //     else {
+    //         alert("The entered captcha is wrong, try again!!")
+    //     }
+    // }
 
-    captchaInput.addEventListener('change', (e) => {
-        let userAnswer = e.target.value;
-        captchaValidation(userAnswer);
-    })
+    // captchaInput.addEventListener('change', (e) => {
+    //     let userAnswer = e.target.value;
+    //     captchaValidation(userAnswer);
+    // })
 </script>
 
 </html>
