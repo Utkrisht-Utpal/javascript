@@ -155,9 +155,154 @@
 // // # Asynchronous JavaScript
 
 
-setTimeout(() => {
-    console.log("Hello world");
-    setTimeout(() => {
-        console.log("After 1 second");
-    }, 1000)
-}, 2000)
+// setTimeout(() => {
+//     console.log("Hello world");
+//     setTimeout(() => {
+//         console.log("After 1 second");
+//     }, 1000)
+// }, 2000)
+
+
+// // Promises
+// const talk = true;
+// const love = true;
+// const reason = true;
+
+// function one() {
+//     return new Promise((resolve, reject) => {
+//         setTimeout(() => {
+//             if (talk == true) {
+//                 resolve("I am talking to my hubby")
+//             }
+//             else reject("Statement not found")
+//         }, 2000)
+//     })
+// }
+
+// function two() {
+//     return new Promise((resolve, reject) => {
+//         setTimeout(() => {
+//             if (love == true) {
+//                 resolve("He is so much lovable...")
+//             }
+//             else reject("Statement not found")
+//         }, 3000)
+//     })
+// }
+
+// function three() {
+//     return new Promise((resolve, reject) => {
+//         setTimeout(() => {
+//             if (reason == true) {
+//                 resolve("Because he looks like a teddy bear")
+//             }
+//             else reject("Statement not found")
+//         }, 1000)
+//     })
+// }
+
+// one().then(data => console.log(data))
+//      .catch(err => console.log(err))
+//      .then(() => two())
+//      .then(data => console.log(data))
+//      .catch(err => console.log(err))
+//      .then(() => three())
+//      .then(data => console.log(data))
+//      .catch(err => console.log(err))
+
+
+// // Async Await
+
+// const talkH = true;
+// const talkW = false;
+
+// function one() {
+//     return new Promise((resolve, reject) => {
+//         setTimeout(() => {
+//             if (talkH == true) {
+//                 resolve("I am talking to my hubby")
+//             }
+//             else reject("Statement not found")
+//         }, 6000)
+//     })
+// }
+
+// function two() {
+//     return new Promise((resolve, reject) => {
+//         setTimeout(() => {
+//             if (talkW == true) {
+//                 resolve("I am talking to my wifey")
+//             }
+//             else reject("Statement not found")
+//         }, 2000)
+//     })
+// }
+
+// async function getData() {
+//     try {
+//         const hubby = await one();
+//         console.log(hubby)
+
+//         const wifey = await two();
+//         console.log(wifey)
+//     }
+
+//     catch (err){
+//         console.log(err)
+//     }
+// }
+
+// getData();
+
+// (async function getUserData() {
+//     console.log("Data is fetching")
+//     try {
+//         let raw = await fetch('https://randomuser.me/api/');
+//         console.log(`The api gave status: ${raw.status}.`)
+//         console.log(`The request was ${raw.type} type.`)
+//         let data = await raw.json()
+//         console.log("Data fetched successfully")
+//         console.log(data);
+//         console.log(data?.info?.version);
+//         console.log("This is the data of the person: ");
+//         console.log(`The name of the person is ${data?.results[0]?.name?.title} ${data?.results[0]?.name?.first} ${data?.results[0]?.name?.last} and ${data?.results[0]?.gender === "female" ? "She" : "He" } is a ${data?.results[0]?.gender} and lives in ${data?.results[0]?.location?.street?.name}, ${data?.results[0]?.location?.city}, ${data?.results[0]?.location?.state}, ${data?.results[0]?.location?.country}.`)
+//     }
+
+//     catch (error) {
+//         console.log(`This is error: ${error}`)
+//     }
+// })()
+
+
+// //Events and event handling
+// const input = document.querySelectorAll("input");
+// const submitbtn = document.querySelector(".submitbtn");
+
+// input.forEach((field) => field.addEventListener('click', () => {
+//     console.log("You clicked it once!!")
+// }))
+
+// input.forEach((field) => field.addEventListener('dblclick', () => {
+//     console.log("You clicked it twice!!")
+// }))
+
+// input.forEach((field) => field.addEventListener('mouseleave', () => {
+//     console.log("You left the field!")
+// }))
+
+// input.forEach((field) => field.addEventListener('change', (event) => {
+//     console.log(event.target.value)
+// }))
+
+
+function createMultiplier(factor) {
+  return function(number) {
+    return number * factor;
+  };
+}
+
+const double = createMultiplier(2);
+const triple = createMultiplier(3);
+
+console.log(double(5));
+console.log(triple(3));
