@@ -1,0 +1,43 @@
+body {
+    background-color: #0d1117;
+    color: white;
+    padding: 0 12px;
+}
+
+#form {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input {
+    outline: 0;
+    border: 0;
+    border-radius: 7px;
+    height: 23px;
+}
+
+.btn {
+    width: 40%;
+    outline: 0;
+    border: 0;
+    border-radius: 7px;
+    padding: 5px 0;
+    font-weight: bolder;
+    transition: all 500ms ease;
+}
+
+.btn:hover{
+    cursor: pointer;
+    border: 0;
+    color: white;
+}
+
+.submitbtn:hover {
+    background-color: green;
+}
+
+.resetbtn:hover {
+    background-color: red;
+}
